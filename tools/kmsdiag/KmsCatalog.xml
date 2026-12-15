@@ -1,0 +1,332 @@
+<?xml version='1.0' encoding='utf-8'?>
+<KmsData>
+  <!-- Product labels only. Source: LM-1997/py-kms commit cc4899cf6fa61a47320da9c11f32c33d647a6794. -->
+  <AppItem DisplayName="Windows">
+    <KmsItem DisplayName="Windows Server 2025" DefaultKmsProtocol="6.0">
+      <SkuItem DisplayName="Windows Server 2025 Azure Core" />
+      <SkuItem DisplayName="Windows Server 2025 Datacenter Azure Edition" />
+      <SkuItem DisplayName="Windows Server 2025 Datacenter" />
+      <SkuItem DisplayName="Windows Server 2025 Standard" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows Server 2022" DefaultKmsProtocol="6.0">
+      <SkuItem DisplayName="Windows Server 2022 Azure Core" />
+      <SkuItem DisplayName="Windows Server 2022 Datacenter Azure Edition" />
+      <SkuItem DisplayName="Windows Server 2022 Datacenter" />
+      <SkuItem DisplayName="Windows Server 2022 Standard" />
+      <SkuItem DisplayName="Windows Server 2022 Datacenter (Semi-Annual Channel)" />
+      <SkuItem DisplayName="Windows Server 2022 Standard (Semi-Annual Channel)" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows Server 2019" DefaultKmsProtocol="6.0">
+      <SkuItem DisplayName="Windows Server 2019 Azure Core" />
+      <SkuItem DisplayName="Windows Server 2019 Essentials" />
+      <SkuItem DisplayName="Windows Server 2019 Datacenter" />
+      <SkuItem DisplayName="Windows Server 2019 Standard" />
+      <SkuItem DisplayName="Windows Server 2019 ARM64" />
+      <SkuItem DisplayName="Windows Server 2019 Datacenter (Semi-Annual Channel)" />
+      <SkuItem DisplayName="Windows Server 2019 Standard (Semi-Annual Channel)" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows Server 2016" DefaultKmsProtocol="6.0">
+      <SkuItem DisplayName="Windows Server 2016 Azure Core" />
+      <SkuItem DisplayName="Windows Server 2016 Essentials" />
+      <SkuItem DisplayName="Windows Server 2016 Datacenter" />
+      <SkuItem DisplayName="Windows Server 2016 Standard" />
+      <SkuItem DisplayName="Windows Server 2016 ARM64" />
+      <SkuItem DisplayName="Windows Server 2016 Datacenter (Semi-Annual Channel)" />
+      <SkuItem DisplayName="Windows Server 2016 Standard (Semi-Annual Channel)" />
+      <SkuItem DisplayName="Windows Server 2016 Cloud Storage" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows Server 2012 R2" DefaultKmsProtocol="6.0">
+      <SkuItem DisplayName="Windows Server 2012 R2 Essentials" />
+      <SkuItem DisplayName="Windows Server 2012 R2 Datacenter" />
+      <SkuItem DisplayName="Windows Server 2012 R2 Standard" />
+      <SkuItem DisplayName="Windows Server 2012 R2 Cloud Storage" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows Server 2012" DefaultKmsProtocol="5.0">
+      <SkuItem DisplayName="Windows Server 2012 Essentials" />
+      <SkuItem DisplayName="Windows Server 2012 Datacenter" />
+      <SkuItem DisplayName="Windows Server 2012 Standard" />
+      <SkuItem DisplayName="Windows Server 2012 MultiPoint Premium" />
+      <SkuItem DisplayName="Windows Server 2012 MultiPoint Standard" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows Server 2008 R2 A (Web and HPC)" DefaultKmsProtocol="4.0">
+      <SkuItem DisplayName="Windows MultiPoint Server 2010" />
+      <SkuItem DisplayName="Windows Server 2008 R2 Web" />
+      <SkuItem DisplayName="Windows Server 2008 R2 HPC Edition" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows Server 2008 R2 B (Standard and Enterprise)" DefaultKmsProtocol="4.0">
+      <SkuItem DisplayName="Windows Server 2008 R2 Standard" />
+      <SkuItem DisplayName="Windows Server 2008 R2 Enterprise" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows Server 2008 R2 C (Datacenter and Itanium)" DefaultKmsProtocol="4.0">
+      <SkuItem DisplayName="Windows Server 2008 R2 Datacenter" />
+      <SkuItem DisplayName="Windows Server 2008 R2 Enterprise for Itanium" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows Server 2008 A (Web and HPC)" DefaultKmsProtocol="4.0">
+      <SkuItem DisplayName="Windows Server 2008 Web" />
+      <SkuItem DisplayName="Windows Server 2008 Compute Cluster" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows Server 2008 B (Standard and Enterprise)" DefaultKmsProtocol="4.0">
+      <SkuItem DisplayName="Windows Server 2008 Standard" />
+      <SkuItem DisplayName="Windows Server 2008 Standard without Hyper-V" />
+      <SkuItem DisplayName="Windows Server 2008 Enterprise" />
+      <SkuItem DisplayName="Windows Server 2008 Enterprise without Hyper-V" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows Server 2008 C (Datacenter and Itanium)" DefaultKmsProtocol="4.0">
+      <SkuItem DisplayName="Windows Server 2008 Datacenter" />
+      <SkuItem DisplayName="Windows Server 2008 Datacenter without Hyper-V" />
+      <SkuItem DisplayName="Windows Server 2008 Enterprise for Itanium" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows Server Next (Preview)" DefaultKmsProtocol="6.0" IsPreview="true">
+      <SkuItem DisplayName="Windows Server Preview Datacenter" />
+      <SkuItem DisplayName="Windows Server Preview Standard" />
+      <SkuItem DisplayName="Windows Server Preview Web" />
+      <SkuItem DisplayName="Windows Server Preview ServerHI" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows 10 ServerRdsh (Volume)" DefaultKmsProtocol="6.0">
+      <SkuItem DisplayName="Windows 10/11 Enterprise multi-session" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows 10/11 China Government" DefaultKmsProtocol="6.0">
+      <SkuItem DisplayName="Windows 10/11 Enterprise G" />
+      <SkuItem DisplayName="Windows 10/11 Enterprise G N" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows 10/11 (Retail)" DefaultKmsProtocol="6.0" IsRetail="true">
+      <SkuItem DisplayName="Windows 10/11 Home" />
+      <SkuItem DisplayName="Windows 10/11 Home N" />
+      <SkuItem DisplayName="Windows 10/11 Home Country Specific" />
+      <SkuItem DisplayName="Windows 10/11 Home Single Language" />
+      <SkuItem DisplayName="Windows 10/11 Insider Preview Core" />
+      <SkuItem DisplayName="Windows 10/11 Insider Preview CoreN" />
+      <SkuItem DisplayName="Windows 10/11 Insider Preview CoreCountrySpecific" />
+      <SkuItem DisplayName="Windows 10/11 Insider Preview CoreSingleLanguage" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows 10 2019 (Volume)" DefaultKmsProtocol="6.0">
+      <SkuItem DisplayName="Windows 10 Enterprise LTSC 2019/2021" />
+      <SkuItem DisplayName="Windows 10 Enterprise LTSC 2019/2021 N" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows 10 2016 (Volume)" DefaultKmsProtocol="6.0">
+      <SkuItem DisplayName="Windows 10 Enterprise 2016 LTSB" />
+      <SkuItem DisplayName="Windows 10 Enterprise 2016 LTSB N" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows 10/11 2015 (Volume)" DefaultKmsProtocol="6.0">
+      <SkuItem DisplayName="Windows 10 Enterprise 2015 LTSB" />
+      <SkuItem DisplayName="Windows 10 Enterprise 2015 LTSB N" />
+      <SkuItem DisplayName="Windows 10/11 Education" />
+      <SkuItem DisplayName="Windows 10/11 Education N" />
+      <SkuItem DisplayName="Windows 10/11 Enterprise" />
+      <SkuItem DisplayName="Windows 10/11 Enterprise N" />
+      <SkuItem DisplayName="Windows 10/11 Pro" />
+      <SkuItem DisplayName="Windows 10/11 Pro N" />
+      <SkuItem DisplayName="Windows 10/11 Pro Education" />
+      <SkuItem DisplayName="Windows 10/11 Pro Education N" />
+      <SkuItem DisplayName="Windows 10/11 Pro Workstation" />
+      <SkuItem DisplayName="Windows 10/11 Pro Workstation N" />
+      <SkuItem DisplayName="Windows 10/11 IoT Enterprise LTSC 2021-2024" />
+      <SkuItem DisplayName="Windows 11 SE" />
+      <SkuItem DisplayName="Windows 11 SE N" />
+      <SkuItem DisplayName="Windows 10 S (Lean)" />
+      <SkuItem DisplayName="Windows 10 Remote Server" />
+      <SkuItem DisplayName="Windows 10/11 Insider Preview Education" />
+      <SkuItem DisplayName="Windows 10/11 Insider Preview EducationN" />
+      <SkuItem DisplayName="Windows 10/11 Insider Preview Enterprise" />
+      <SkuItem DisplayName="Windows 10/11 Insider Preview EnterpriseN" />
+      <SkuItem DisplayName="Windows 10/11 Insider Preview EnterpriseS" />
+      <SkuItem DisplayName="Windows 10/11 Insider Preview EnterpriseSN" />
+      <SkuItem DisplayName="Windows 10/11 Insider Preview Professional" />
+      <SkuItem DisplayName="Windows 10/11 Insider Preview ProfessionalN" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows 10 Unknown (Volume)" DefaultKmsProtocol="6.0" />
+    <KmsItem DisplayName="Windows 8.1 (Volume)" DefaultKmsProtocol="6.0">
+      <SkuItem DisplayName="Windows 8.1 Enterprise" />
+      <SkuItem DisplayName="Windows 8.1 Enterprise N" />
+      <SkuItem DisplayName="Windows 8.1 Professional" />
+      <SkuItem DisplayName="Windows 8.1 Professional N" />
+      <SkuItem DisplayName="Windows 8.1 Embedded Industry Automotive" />
+      <SkuItem DisplayName="Windows 8.1 Embedded Industry Enterprise" />
+      <SkuItem DisplayName="Windows 8.1 Embedded Industry Professional" />
+      <SkuItem DisplayName="Windows 8.1 Core Connected" />
+      <SkuItem DisplayName="Windows 8.1 Core Connected N" />
+      <SkuItem DisplayName="Windows 8.1 Core Connected Country Specific" />
+      <SkuItem DisplayName="Windows 8.1 Core Connected Single Language" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows 8.1 (Retail)" DefaultKmsProtocol="6.0" IsRetail="true">
+      <SkuItem DisplayName="Windows 8.1 Core" />
+      <SkuItem DisplayName="Windows 8.1 Core N" />
+      <SkuItem DisplayName="Windows 8.1 Core Country Specific" />
+      <SkuItem DisplayName="Windows 8.1 Core Single Language" />
+      <SkuItem DisplayName="Windows 8.1 Core ARM" />
+      <SkuItem DisplayName="Windows 8.1 Professional WMC" />
+      <SkuItem DisplayName="Windows 8.1 Professional Student" />
+      <SkuItem DisplayName="Windows 8.1 Professional Student N" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows 8 (Volume)" DefaultKmsProtocol="5.0">
+      <SkuItem DisplayName="Windows 8 Enterprise" />
+      <SkuItem DisplayName="Windows 8 Enterprise N" />
+      <SkuItem DisplayName="Windows 8 Professional" />
+      <SkuItem DisplayName="Windows 8 Professional N" />
+      <SkuItem DisplayName="Windows 8 Embedded Industry Enterprise" />
+      <SkuItem DisplayName="Windows 8 Embedded Industry Professional" />
+      <SkuItem DisplayName="Windows 8 Embedded POSReady [Beta]" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows 8 (Retail)" DefaultKmsProtocol="5.0" IsRetail="true">
+      <SkuItem DisplayName="Windows 8 Core" />
+      <SkuItem DisplayName="Windows 8 Core N" />
+      <SkuItem DisplayName="Windows 8 Core Country Specific" />
+      <SkuItem DisplayName="Windows 8 Core Single Language" />
+      <SkuItem DisplayName="Windows 8 Core ARM" />
+      <SkuItem DisplayName="Windows 8 Professional WMC" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows 7" DefaultKmsProtocol="4.0">
+      <SkuItem DisplayName="Windows 7 Enterprise" />
+      <SkuItem DisplayName="Windows 7 Enterprise E" />
+      <SkuItem DisplayName="Windows 7 Enterprise N" />
+      <SkuItem DisplayName="Windows 7 Professional" />
+      <SkuItem DisplayName="Windows 7 Professional E" />
+      <SkuItem DisplayName="Windows 7 Professional N" />
+      <SkuItem DisplayName="Windows 7 ThinPC" />
+      <SkuItem DisplayName="Windows 7 Embedded POSReady" />
+      <SkuItem DisplayName="Windows 7 Embedded Standard" />
+    </KmsItem>
+    <KmsItem DisplayName="Windows Vista" DefaultKmsProtocol="4.0">
+      <SkuItem DisplayName="Windows Vista Business" />
+      <SkuItem DisplayName="Windows Vista Business N" />
+      <SkuItem DisplayName="Windows Vista Enterprise" />
+      <SkuItem DisplayName="Windows Vista Enterprise N" />
+    </KmsItem>
+  </AppItem>
+  <AppItem DisplayName="Office 14 (2010)">
+    <KmsItem DisplayName="Office 2010" DefaultKmsProtocol="4.0">
+      <SkuItem DisplayName="Office Access 2010" />
+      <SkuItem DisplayName="Office Excel 2010" />
+      <SkuItem DisplayName="Office Groove 2010" />
+      <SkuItem DisplayName="Office InfoPath 2010" />
+      <SkuItem DisplayName="Office Mondo 1 2010" />
+      <SkuItem DisplayName="Office Mondo 2 2010" />
+      <SkuItem DisplayName="Office OneNote 2010" />
+      <SkuItem DisplayName="Office OutLook 2010" />
+      <SkuItem DisplayName="Office PowerPoint 2010" />
+      <SkuItem DisplayName="Office Professional Plus 2010" />
+      <SkuItem DisplayName="Office Project Pro 2010" />
+      <SkuItem DisplayName="Office Project Standard 2010" />
+      <SkuItem DisplayName="Office Publisher 2010" />
+      <SkuItem DisplayName="Office Small Business Basics 2010" />
+      <SkuItem DisplayName="Office Standard 2010" />
+      <SkuItem DisplayName="Office Visio Premium 2010" />
+      <SkuItem DisplayName="Office Visio Pro 2010" />
+      <SkuItem DisplayName="Office Visio Standard 2010" />
+      <SkuItem DisplayName="Office Word 2010" />
+    </KmsItem>
+  </AppItem>
+  <AppItem DisplayName="Office 2013 / 2016 / 2019 / LTSC 2021 / LTSC 2024">
+    <KmsItem DisplayName="Office 2013" DefaultKmsProtocol="5.0">
+      <SkuItem DisplayName="Office Access 2013" />
+      <SkuItem DisplayName="Office Excel 2013" />
+      <SkuItem DisplayName="Office InfoPath 2013" />
+      <SkuItem DisplayName="Office Lync 2013" />
+      <SkuItem DisplayName="Office Mondo 2013" />
+      <SkuItem DisplayName="Office OneNote 2013" />
+      <SkuItem DisplayName="Office OutLook 2013" />
+      <SkuItem DisplayName="Office PowerPoint 2013" />
+      <SkuItem DisplayName="Office Professional Plus 2013" />
+      <SkuItem DisplayName="Office Project Pro 2013" />
+      <SkuItem DisplayName="Office Project Standard 2013" />
+      <SkuItem DisplayName="Office Publisher 2013" />
+      <SkuItem DisplayName="Office Standard 2013" />
+      <SkuItem DisplayName="Office Visio Pro 2013" />
+      <SkuItem DisplayName="Office Visio Standard 2013" />
+      <SkuItem DisplayName="Office Word 2013" />
+    </KmsItem>
+    <KmsItem DisplayName="Office 2013 (Pre-release)" DefaultKmsProtocol="5.0" IsPreview="true">
+      <SkuItem DisplayName="Office Access 2013 (Pre-Release)" />
+      <SkuItem DisplayName="Office Excel 2013 (Pre-Release)" />
+      <SkuItem DisplayName="Office Groove 2013 (Pre-Release)" />
+      <SkuItem DisplayName="Office InfoPath 2013 (Pre-Release)" />
+      <SkuItem DisplayName="Office Lync 2013 (Pre-Release)" />
+      <SkuItem DisplayName="Office Mondo 2013 (Pre-Release)" />
+      <SkuItem DisplayName="Office OneNote 2013 (Pre-Release)" />
+      <SkuItem DisplayName="Office Outlook 2013 (Pre-Release)" />
+      <SkuItem DisplayName="Office PowerPoint 2013 (Pre-Release)" />
+      <SkuItem DisplayName="Office Professional Plus 2013 (Pre-Release)" />
+      <SkuItem DisplayName="Office Project Pro 2013 (Pre-Release)" />
+      <SkuItem DisplayName="Office Project Standard 2013 (Pre-Release)" />
+      <SkuItem DisplayName="Office Publisher 2013 (Pre-Release)" />
+      <SkuItem DisplayName="Office Visio Pro 2013 (Pre-Release)" />
+      <SkuItem DisplayName="Office Visio Standard 2013 (Pre-Release)" />
+      <SkuItem DisplayName="Office Word 2013 (Pre-Release)" />
+    </KmsItem>
+    <KmsItem DisplayName="Office 2016" DefaultKmsProtocol="6.0">
+      <SkuItem DisplayName="Office Access 2016" />
+      <SkuItem DisplayName="Office Excel 2016" />
+      <SkuItem DisplayName="Office Mondo 2016" />
+      <SkuItem DisplayName="Office Mondo R 2016" />
+      <SkuItem DisplayName="Office OneNote 2016" />
+      <SkuItem DisplayName="Office Outlook 2016" />
+      <SkuItem DisplayName="Office Powerpoint 2016" />
+      <SkuItem DisplayName="Office Professional Plus 2016" />
+      <SkuItem DisplayName="Office Project Pro 2016" />
+      <SkuItem DisplayName="Office Project Pro 2016 C2R" />
+      <SkuItem DisplayName="Office Project Standard 2016" />
+      <SkuItem DisplayName="Office Project Standard 2016 C2R" />
+      <SkuItem DisplayName="Office Publisher 2016" />
+      <SkuItem DisplayName="Office Skype for Business 2016" />
+      <SkuItem DisplayName="Office Standard 2016" />
+      <SkuItem DisplayName="Office Visio Pro 2016" />
+      <SkuItem DisplayName="Office Visio Pro 2016 C2R" />
+      <SkuItem DisplayName="Office Visio Standard 2016" />
+      <SkuItem DisplayName="Office Visio Standard 2016 C2R" />
+      <SkuItem DisplayName="Office Word 2016" />
+    </KmsItem>
+    <KmsItem DisplayName="Office 2019" DefaultKmsProtocol="6.0">
+      <SkuItem DisplayName="Office Access 2019" />
+      <SkuItem DisplayName="Office Excel 2019" />
+      <SkuItem DisplayName="Office Outlook 2019" />
+      <SkuItem DisplayName="Office Powerpoint 2019" />
+      <SkuItem DisplayName="Office Professional Plus 2019" />
+      <SkuItem DisplayName="Office Project Pro 2019" />
+      <SkuItem DisplayName="Office Project Standard 2019" />
+      <SkuItem DisplayName="Office Publisher 2019" />
+      <SkuItem DisplayName="Office Skype for Business 2019" />
+      <SkuItem DisplayName="Office Standard 2019" />
+      <SkuItem DisplayName="Office Visio Pro 2019" />
+      <SkuItem DisplayName="Office Visio Standard 2019" />
+      <SkuItem DisplayName="Office Word 2019" />
+      <SkuItem DisplayName="Office Professional Plus 2019 Preview" />
+      <SkuItem DisplayName="Office Project Pro 2019 Preview" />
+      <SkuItem DisplayName="Office Visio Pro 2019 Preview" />
+    </KmsItem>
+    <KmsItem DisplayName="Office 2021" DefaultKmsProtocol="6.0" IsPreview="false">
+      <SkuItem DisplayName="Office Access LTSC 2021" />
+      <SkuItem DisplayName="Office Excel LTSC 2021" />
+      <SkuItem DisplayName="Office Outlook LTSC 2021" />
+      <SkuItem DisplayName="Office Powerpoint LTSC 2021" />
+      <SkuItem DisplayName="Office LTSC Professional Plus 2021" />
+      <SkuItem DisplayName="Office Project Pro 2021" />
+      <SkuItem DisplayName="Office Project Standard 2021" />
+      <SkuItem DisplayName="Office Publisher LTSC 2021" />
+      <SkuItem DisplayName="Office Skype for Business LTSC 2021" />
+      <SkuItem DisplayName="Office LTSC Standard 2021" />
+      <SkuItem DisplayName="Office Visio LTSC Pro 2021" />
+      <SkuItem DisplayName="Office Visio LTSC Standard 2021" />
+      <SkuItem DisplayName="Office Word LTSC 2021" />
+      <SkuItem DisplayName="Office Professional Plus 2021 Preview" />
+      <SkuItem DisplayName="Office Project Pro 2021 Preview" />
+      <SkuItem DisplayName="Office Visio Pro 2021 Preview" />
+    </KmsItem>
+    <KmsItem DisplayName="Office 2024" DefaultKmsProtocol="6.0" IsPreview="false">
+      <SkuItem DisplayName="Office Access LTSC 2024" />
+      <SkuItem DisplayName="Office Excel LTSC 2024" />
+      <SkuItem DisplayName="Office Outlook LTSC 2024" />
+      <SkuItem DisplayName="Office Powerpoint LTSC 2024" />
+      <SkuItem DisplayName="Office LTSC Professional Plus 2024" />
+      <SkuItem DisplayName="Office Project Pro 2024" />
+      <SkuItem DisplayName="Office Project Standard 2024" />
+      <SkuItem DisplayName="Office Skype for Business LTSC 2024" />
+      <SkuItem DisplayName="Office LTSC Standard 2024" />
+      <SkuItem DisplayName="Office Visio LTSC Pro 2024" />
+      <SkuItem DisplayName="Office Visio LTSC Standard 2024" />
+      <SkuItem DisplayName="Office Word LTSC 2024" />
+      <SkuItem DisplayName="Office Professional Plus 2024 Preview" />
+      <SkuItem DisplayName="Office Project Pro 2024 Preview" />
+      <SkuItem DisplayName="Office Visio Pro 2024 Preview" />
+    </KmsItem>
+  </AppItem>
+</KmsData>
