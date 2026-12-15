@@ -18,7 +18,7 @@ exe = EXE(
     analysis.binaries,
     analysis.datas,
     [],
-    name="KmsDiag",
+    name="PYkms",
     console=True,
     upx=False,
 )

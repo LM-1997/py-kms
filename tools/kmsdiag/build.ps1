@@ -8,7 +8,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 if (-not $IsWindows) {
-    throw 'Build KmsDiag.exe on Windows.'
+    throw 'Build PYkms.exe on Windows.'
 }
 
 $spec = Join-Path $PSScriptRoot 'KmsDiag.spec'
@@ -67,7 +67,7 @@ try {
     $env:PYINSTALLER_CONFIG_DIR = $previousConfigDir
 }
 
-$exePath = Join-Path $distPath 'KmsDiag.exe'
+$exePath = Join-Path $distPath 'PYkms.exe'
 if (-not (Test-Path -LiteralPath $exePath -PathType Leaf)) {
     throw "Build output is missing: $exePath"
 }

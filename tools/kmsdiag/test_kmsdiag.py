@@ -75,14 +75,14 @@ class CliTests(unittest.TestCase):
         connect.assert_not_called()
 
     def test_domain_connects_to_srv_host_and_port_without_sending_data(self):
-        record = SimpleNamespace(priority=10, target=dns.name.from_text("kms.example.test."), port=61688)
+        record = SimpleNamespace(priority=10, target=dns.name.from_text("kms.example.test."), port=1689)
         connection = MagicMock()
         with patch.object(kmsdiag.dns.resolver, "resolve", return_value=[record]), \
              patch.object(kmsdiag.socket, "create_connection", return_value=connection) as connect:
             code, output, _ = self.run_cli("check", "--domain", "example.test")
         self.assertEqual(code, 0)
-        self.assertIn("kms.example.test:61688", output)
-        connect.assert_called_once_with(("kms.example.test", 61688), timeout=3)
+        self.assertIn("kms.example.test:1689", output)
+        connect.assert_called_once_with(("kms.example.test", 1689), timeout=3)
         connection.__enter__.return_value.send.assert_not_called()
         connection.__enter__.return_value.sendall.assert_not_called()
         connection.__enter__.return_value.recv.assert_not_called()
@@ -95,6 +95,20 @@ class CliTests(unittest.TestCase):
         self.assertEqual(code, 1)
         self.assertIn("未提供可用的服务端点", output)
         connect.assert_not_called()
+
+    def test_direct_host_defaults_to_61688(self):
+        with patch.object(kmsdiag.socket, "create_connection") as connect:
+            code, output, _ = self.run_cli("check", "--host", "localhost")
+        self.assertEqual(code, 0)
+        self.assertIn("[TCP] localhost:61688", output)
+        connect.assert_called_once_with(("localhost", 61688), timeout=3)
+
+    def test_direct_host_accepts_1688_override(self):
+        with patch.object(kmsdiag.socket, "create_connection") as connect:
+            code, output, _ = self.run_cli("check", "--host", "localhost", "--port", "1688")
+        self.assertEqual(code, 0)
+        self.assertIn("[TCP] localhost:1688", output)
+        connect.assert_called_once_with(("localhost", 1688), timeout=3)
 
     def test_tcp_timeout_uses_selected_timeout(self):
         with patch.object(kmsdiag.socket, "create_connection", side_effect=socket.timeout) as connect:

@@ -13,6 +13,7 @@ import dns.resolver
 
 
 CATALOG_PATH = Path(__file__).with_name("KmsCatalog.xml")
+DEFAULT_DIRECT_PORT = 61688
 PRODUCT_ALIASES = {
     "officeltsc2021": "Office 2021",
     "officeltsc2024": "Office 2024",
@@ -103,27 +104,27 @@ def discover_services(query: str, timeout: float) -> tuple[ServiceEndpoint, ...]
     }))
 
 
-def check_connectivity(host: str | None, domain: str | None, port: int | None, timeout: float) -> int:
+def check_connectivity(host: str | None, domain: str | None, port: int, timeout: float) -> int:
     if domain is not None:
         query = f"_vlmcs._tcp.{domain.rstrip('.')}."
         try:
             endpoints = discover_services(query, timeout)
         except (dns.resolver.NXDOMAIN, dns.resolver.NoAnswer):
-            print(f"DNS：{query} 无 SRV 记录。")
+            print(f"[DNS] {query}  无 SRV 记录。")
             return 1
         except dns.exception.Timeout:
-            print(f"DNS：查询 {query} 超时。")
+            print(f"[DNS] {query}  查询超时。")
             return 1
         except (dns.exception.DNSException, OSError, UnicodeError) as error:
-            print(f"DNS：查询 {query} 失败（{error}）。")
+            print(f"[DNS] {query}  查询失败（{error}）。")
             return 1
         if not endpoints:
-            print(f"DNS：{query} 未提供可用的服务端点。")
+            print(f"[DNS] {query}  未提供可用的服务端点。")
             return 1
-        print(f"DNS：{query} 找到 {len(endpoints)} 个服务端点。")
+        print(f"[DNS] {query}  找到 {len(endpoints)} 个服务端点。")
     else:
         target = host[1:-1] if host.startswith("[") and host.endswith("]") else host
-        print(f"DNS：使用指定的目标 {target}，跳过 SRV 查询。")
+        print(f"[DNS] {target}  使用指定主机，跳过 SRV 查询。")
         endpoints = (ServiceEndpoint(0, target, port),)
 
     reachable = False
@@ -134,14 +135,14 @@ def check_connectivity(host: str | None, domain: str | None, port: int | None, t
             with socket.create_connection((endpoint.host, endpoint.port), timeout=timeout):
                 pass
         except socket.timeout:
-            print(f"TCP：{address} 连接超时。")
+            print(f"[TCP] {address}  连接超时。")
         except (socket.gaierror, UnicodeError) as error:
-            print(f"DNS：无法解析 {endpoint.host}（{error}）。")
-            print(f"TCP：{address} 无法建立连接。")
+            print(f"[DNS] {endpoint.host}  无法解析（{error}）。")
+            print(f"[TCP] {address}  无法建立连接。")
         except OSError as error:
-            print(f"TCP：{address} 连接失败（{error}）。")
+            print(f"[TCP] {address}  连接失败（{error}）。")
         else:
-            print(f"TCP：{address} 连接成功。")
+            print(f"[TCP] {address}  连接成功。")
             reachable = True
     return 0 if reachable else 1
 
@@ -177,7 +178,7 @@ def required_text(raw: str) -> str:
 
 
 def create_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(prog="KmsDiag", description="KMS 产品目录与连接诊断")
+    parser = argparse.ArgumentParser(prog="PYkms", description="KMS 产品目录与连接诊断")
     commands = parser.add_subparsers(dest="command", required=True)
 
     catalog = commands.add_parser("catalog", help="查看离线产品目录")
@@ -188,7 +189,7 @@ def create_parser() -> argparse.ArgumentParser:
     target = check.add_mutually_exclusive_group(required=True)
     target.add_argument("--host", type=required_text, help="指定主机名或 IP 地址")
     target.add_argument("--domain", type=required_text, help="通过域名查询 KMS SRV 记录")
-    check.add_argument("--port", type=valid_port, help="与 --host 搭配，默认 1688")
+    check.add_argument("--port", type=valid_port, help=f"与 --host 搭配，默认 {DEFAULT_DIRECT_PORT}，可指定 1688")
     check.add_argument("--timeout", type=valid_timeout, default=3, help="每次查询或连接的超时秒数")
 
     commands.add_parser("status", help="读取本机 Windows 和 Office 的许可状态")
@@ -203,7 +204,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "check":
         if args.domain is not None and args.port is not None:
             parser.error("--port 只能与 --host 一起使用。")
-        return check_connectivity(args.host, args.domain, args.port or 1688, args.timeout)
+        return check_connectivity(args.host, args.domain, args.port or DEFAULT_DIRECT_PORT, args.timeout)
     return show_local_status()
 
 
