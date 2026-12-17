@@ -6,6 +6,12 @@
 ![docker-pulls](https://img.shields.io/docker/pulls/pykmsorg/py-kms)
 ![read-the-docs](https://img.shields.io/readthedocs/py-kms)
 
+## PYkms Windows 诊断工具
+
+本分支提供 `PYkms.exe` 命令行工具。支持离线查询 Windows 和 Office 产品及具体版本、检查 DNS SRV 记录与 TCP 连通性、读取本机 Windows 和批量许可版 Office 的许可状态。
+
+手动指定主机时默认使用 `61688`，可以用 `--port 1688` 或其他端口覆盖。通过域名发现主机时使用 SRV 记录公布的端口。命令示例与源码构建方法见 [中文使用说明](./tools/kmsdiag/README.zh-CN.md)。
+
 _Keep in mind that this project is not intended for production use. Feel free to use it to test your own systems or maybe even learn something from the protocol structure._ 😉
 
 ## History
