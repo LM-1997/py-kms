@@ -16,7 +16,7 @@ PYkms 是 Windows 诊断工具。`catalog` 查询内嵌的 Windows 和 Office �
 .\PYkms.exe status
 ```
 
-示例中的主机和域名请替换为你有权检查的目标。使用 `--host` 时默认检查 `61688`，可以用 `--port` 指定 `1688` 或实际端口。`--domain` 查询 `_vlmcs._tcp` 的 SRV 记录，并使用其中公布的端口。`--timeout` 用来调整每次查询或连接的超时秒数。
+示例中的主机和域名请替换为你有权检查的目标。使用 `--host` 时可以用 `--port` 指定端口。`--domain` 查询 `_vlmcs._tcp` 的 SRV 记录，并使用其中公布的端口。`--timeout` 用来调整每次查询或连接的超时秒数。
 
 ## 从源码构建
 
